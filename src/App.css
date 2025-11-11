@@ -1,0 +1,43 @@
+.App {
+  max-width: 600px;
+  margin: auto;
+  font-family: Arial, sans-serif;
+  padding: 20px;
+}
+
+.messages {
+  border: 1px solid #ccc;
+  height: 300px;
+  overflow-y: auto;
+  padding: 10px;
+  margin-bottom: 10px;
+}
+
+.message {
+  margin: 5px 0;
+}
+
+.message.system {
+  color: gray;
+  font-style: italic;
+}
+
+.message.error {
+  color: red;
+}
+
+.input {
+  display: flex;
+}
+
+.input input {
+  flex: 1;
+  padding: 5px;
+  font-size: 16px;
+}
+
+.input button {
+  padding: 5px 10px;
+  font-size: 16px;
+  margin-left: 5px;
+}
